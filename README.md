@@ -177,9 +177,11 @@ Focuses on hourly demand, city-level performance, operational metrics, and store
 
 ### Dashboard Screenshots
 
-Add your three dashboard screenshots in this section.
+![Executive Overview](assets/executive_overview.png)
 
-<!-- Add screenshot paths after saving your dashboard images in the assets folder. -->
+![Free Delivery Experiment](assets/free_delivery_experiment.png)
+
+![Night Operations](assets/night_operations.png)
 
 ## 8. Business Recommendations
 
