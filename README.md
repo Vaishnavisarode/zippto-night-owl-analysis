@@ -183,7 +183,12 @@ Focuses on hourly demand, city-level performance, operational metrics, and store
 
 ![Night Operations](assets/night_operations.png)
 
-## 8. Business Recommendations
+## 8. Project Reports
+
+- [CFO Recommendation Memo](reports/CFO_Recommendation_Memo.pdf)
+- [AI Judgment Report](reports/AI_Judgment_Report.pdf)
+
+## 9. Business Recommendations
 
 Based on the analysis, the recommended approach is to optimise the existing Night Owl programme rather than expand it in its current form.
 
@@ -195,7 +200,7 @@ Key recommendations:
 4. Monitor contribution after fixed costs alongside order volume and service performance.
 5. Run further controlled experiments before scaling promotional incentives.
 
-## 9. Project Structure
+## 10. Project Structure
 
 ```text
 zippto-night-owl-analysis/
@@ -225,7 +230,7 @@ zippto-night-owl-analysis/
 ```
 
 
-## 10. Conclusion
+## 11. Conclusion
 
 The Zippto Night Owl analysis demonstrates why evaluating a business initiative requires looking beyond order growth.
 
